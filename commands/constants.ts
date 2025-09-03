@@ -1,0 +1,9 @@
+export const MENU = "menu";
+export const START = "start";
+export const STOP = "stop";
+export const CREATE_GROUP = "create_group";
+export const ADD_TO_GROUP = "add_to_group";
+export const REMOVE_FROM_GROUP = "remove_from_group";
+export const MAILING = "mailing";
+export const SEARCH_PERSON = "search_person";
+export const MESSAGE = "message"
